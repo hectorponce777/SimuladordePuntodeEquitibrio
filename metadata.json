@@ -1,0 +1,6 @@
+{
+  "name": "Simulador de Oferta y Demanda",
+  "description": "Visualizador interactivo de las curvas de oferta y demanda en tiempo real para estudiantes de economía.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
